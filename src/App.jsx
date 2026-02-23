@@ -6,7 +6,7 @@ import { loadStripe } from '@stripe/stripe-js';
 const STRIPE_PUBLISHABLE_KEY = 'pk_live_51RhU40KODBBQabSKUZkJX65C2ZdsjQyNV8CLBLvARDwJ3N0AI6bUav9J2Bdcb9twaHzoypAXPWOidUlhnrWXI2no008TLC3WbE';
 const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbw3BLMhoj3Qmbfuf70EyxP4aet_BcTg9IV95IAuY4c9NhxbABJxxQI2qoPBtuXr-8rh/exec';
 
-const stripePromise = loadStripe(STRIPE_PUBLISHABLE_KEY);
+const stripePromise = loadStripe(STRIPE_PUBLISHABLE_KEY); 
 
 const FitClinicPricing = () => {
   const [step, setStep] = useState('start');
