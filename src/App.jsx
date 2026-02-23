@@ -4,7 +4,7 @@ import { loadStripe } from '@stripe/stripe-js';
 
 // Configuration
 const STRIPE_PUBLISHABLE_KEY = 'pk_live_51RhU40KODBBQabSKUZkJX65C2ZdsjQyNV8CLBLvARDwJ3N0AI6bUav9J2Bdcb9twaHzoypAXPWOidUlhnrWXI2no008TLC3WbE';
-const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbw3BLMhoj3Qmbfuf70EyxP4aet_BcTg9IV95IAuY4c9NhxbABJxxQI2qoPBtuXr-8rh/exec';
+const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxvdgF-WyXd4nmIQkdGos-qWGe7K9D5lHB32GLzA33xjtshIe12193nCC4iisqqJFw-/exec';
 
 const stripePromise = loadStripe(STRIPE_PUBLISHABLE_KEY); 
 
